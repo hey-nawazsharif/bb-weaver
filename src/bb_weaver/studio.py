@@ -69,6 +69,7 @@ _HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b1020'/><circle cx='10' cy='10' r='4' fill='%2360a5fa'/><circle cx='22' cy='10' r='4' fill='%2334d399'/><circle cx='16' cy='22' r='4' fill='%23f87171'/><path d='M10 10L22 10L16 22Z' fill='none' stroke='%2398a6cc' stroke-width='2'/></svg>" />
 <title>Blackboard Weaver — Irys Stateful Swarms Reconciliation Studio</title>
 <style>
 :root {
@@ -456,7 +457,7 @@ function renderRescue() {
   const rows = DATA.near_miss_rescue;
   const pin = currentTask.pinboard;
   document.getElementById('tab-rescue').innerHTML = `
-    <p class="sub" style="margin-top:0;">Honest audit of all <strong>15 real failed criteria</strong> in <code>scores.json</code> across the 3 near-miss Harvey LAB tasks: <strong>12/15</strong> were already inside the blackboard, <strong>8</strong> explicitly rescued from BB, <strong>1</strong> injected by deterministic legal rule (<code>UCC §9-506(c)</code>), <strong>3</strong> not yet pinned, <strong>2</strong> genuinely missing from raw BB (extraction gap).</p>
+    <p class="sub" style="margin-top:0;">Honest audit of all <strong>15 real failed criteria</strong> in <code>scores.json</code> across the 3 near-miss Harvey LAB tasks: <strong>12/15</strong> were already inside the blackboard (<strong>8</strong> rescued from BB, <strong>4</strong> not yet pinned), plus <strong>1</strong> injected by deterministic legal rule (<code>UCC §9-506(c)</code>) and <strong>2</strong> genuinely missing from raw BB (extraction gap).</p>
     <table>
       <tr><th>Task</th><th>Criterion</th><th>Failed Requirement</th><th>BB Hits</th><th>Status</th></tr>
       ${rows.map(r => {
