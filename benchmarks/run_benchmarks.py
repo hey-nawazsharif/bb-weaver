@@ -18,8 +18,7 @@ from bb_weaver.pipeline import WeaveOptions, weave_blackboard
 from bb_weaver.value_conflicts import detect_value_conflicts
 
 REF_EXAMPLES = Path(
-    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/"
-    "df8390af-11ca-4556-88e2-8f7bede0db73/scratch/ref/irys-stateful-swarms/examples"
+    os.environ.get("IRYS_EXAMPLES_DIR", str(ROOT.parent / "irys-stateful-swarms" / "examples"))
 )
 
 REAL_TASKS = [

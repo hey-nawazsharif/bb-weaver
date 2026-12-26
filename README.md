@@ -9,7 +9,10 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](#quickstart)
 [![Zero Dependencies](https://img.shields.io/badge/runtime_deps-0-brightgreen.svg)](#quickstart)
 [![Synthetic F1](https://img.shields.io/badge/synthetic_F1-1.000_(0_FP)-success.svg)](benchmarks/BENCHMARK_REPORT.md)
+[![Live Studio](https://img.shields.io/badge/live_studio-GitHub_Pages-8b5cf6.svg)](https://hey-nawazsharif.github.io/bb-weaver/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+
+> **Interactive Studio (Live):** https://hey-nawazsharif.github.io/bb-weaver/ — inspect all 6 real Harvey LAB blackboards, entity drift, lookalike guards, woven graph, confidence calibration, or drag-and-drop your own `state.json`.
 
 ---
 
@@ -67,7 +70,7 @@ Woven Blackboard JSON (native schema preserved) + Reconciliation Report + Offlin
 Requires only **Python 3.11+** (zero pip packages needed):
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/hey-nawazsharif/bb-weaver.git
 cd bb-weaver
 export PYTHONPATH=src
 

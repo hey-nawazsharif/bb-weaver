@@ -26,8 +26,8 @@ Everything below is copy-paste ready so you maximize **Product Sense**, **Engine
 - **Tech Stack:** `Python 3.11+ (stdlib only), JSON-RPC 2.0 MCP Server, HTML5/Canvas Offline Studio (GitHub Pages), unittest`
 - **Verification:** `F1 = 1.000 (TP=9, TN=7, FP=0, FN=0)` on labeled fault-injection suite; all 5 unit/CLI/MCP/real-Harvey-LAB regression tests pass in `2.2s`; full 6,428-entry benchmark runs in `3.41s` with zero API keys.
 - **Links to fill after pushing:**
-  - GitHub Repo: `https://github.com/<your-username>/bb-weaver`
-  - Live Studio (GitHub Pages): `https://<your-username>.github.io/bb-weaver/`
+  - GitHub Repo: `https://github.com/hey-nawazsharif/bb-weaver`
+  - Live Studio (GitHub Pages): `https://hey-nawazsharif.github.io/bb-weaver/`
   - Demo Video (90s): `<youtube-or-loom-url>`
   - Upstream Issue / PR on `dl1683/irys-stateful-swarms`: `<issue-or-pr-url>`
 
@@ -69,7 +69,7 @@ Zero LLM calls, 3.41 seconds total:
 **Tweet 5 (Try It + Honest Caveat):**
 Drop it right beside `@iqidis/blackboard-mcp` as a 5-tool MCP server, run the zero-dep CLI, or drag-and-drop any blackboard JSON into the offline interactive Studio.
 Honest caveat: pinning proves the facts survive into synthesis; re-running Harvey LAB LLM synthesis is the next test.
-Repo + live Studio + upstream patch: <LINKS>
+Repo + live Studio + upstream patch: https://github.com/hey-nawazsharif/bb-weaver | https://hey-nawazsharif.github.io/bb-weaver/
 
 ---
 
@@ -92,7 +92,7 @@ Repo + live Studio + upstream patch: <LINKS>
 > • Achieved **F1 = 1.000 (0 false positives)** on a 16-case fault-injection benchmark
 > • Submitted an exact 8-line upstream patch (`UPSTREAM_PATCH.md`) for the ID collision bug
 >
-> Try the offline Studio (drag-and-drop your own `state.json`), CLI, or MCP server here: `<GITHUB_LINK>` | Live Demo: `<PAGES_LINK>`
+> Try the offline Studio (drag-and-drop your own `state.json`), CLI, or MCP server here: https://github.com/hey-nawazsharif/bb-weaver | Live Demo: https://hey-nawazsharif.github.io/bb-weaver/
 >
 > #ProveItWithIRYS #AI #AIAgents #OpenSource #MCP #Hack2skill
 
@@ -119,7 +119,7 @@ Repo + live Studio + upstream patch: <LINKS>
 > 1. **Bug in `src/swarm/blackboard.py:89-97`:** `_ensure_unique_id()` stops after 100 retries when `_entry_counter` resets below existing IDs, causing silent overwrites in `self._entry_index` (**1,203 collisions in `compare-credit-agreement`, 123 in `extract-transaction-entity`, 85 in `draft-safe-agreement`, 67 in `extract-lien-and-debt`**). Minimal 8-line fix is in `UPSTREAM_PATCH.md`.
 > 2. **`bb-weaver` (MIT, zero deps, stdio MCP + CLI + offline Studio):** deterministically repairs IDs, catches entity-name drift (`Zenith Petrochem`/`Petrochemical` via `JAFZA-2019-08771`; `Pinnacle Industrial Solutions` via `EIN 34-2187650`) while guarding lookalikes, resurrects `contradicts`/`supports` edges (`0 → +82` contradicts across the 6 snapshots), calibrates flat `0.9+` confidence, and emits a Synthesis Survival Contract.
 >
-> Repo: `<GITHUB_LINK>` · Interactive Studio: `<PAGES_LINK>`
+> Repo: https://github.com/hey-nawazsharif/bb-weaver · Interactive Studio: https://hey-nawazsharif.github.io/bb-weaver/
 > Happy to open a clean upstream PR for the ID collision fix if useful!
 >
 > Best,
