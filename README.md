@@ -13,6 +13,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
 > **Interactive Studio (Live):** https://hey-nawazsharif.github.io/bb-weaver/ — inspect all 6 real Harvey LAB blackboards, entity drift, lookalike guards, woven graph, confidence calibration, or drag-and-drop your own `state.json`.
+>
+> **Demo Video (1080p, 2:18, narrated):** [`demo/bb_weaver_demo.mp4`](https://github.com/hey-nawazsharif/bb-weaver/raw/main/demo/bb_weaver_demo.mp4) · Subtitles: [`demo/bb_weaver_demo.srt`](demo/bb_weaver_demo.srt)
 
 ---
 
