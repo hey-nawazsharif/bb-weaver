@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bb-weaver"
+version = "0.1.0"
+description = "Deterministic graph resurrection, entity-drift reconciliation, ID repair, and synthesis-survival layer for Irys Stateful Swarms & @iqidis/blackboard-mcp"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Nawaz Sharif" }]
+keywords = ["irys", "stateful-swarms", "blackboard", "mcp", "multi-agent", "knowledge-graph", "entity-resolution"]
+dependencies = []
+
+[project.scripts]
+bb-weaver = "bb_weaver.cli:main"
+bb-weaver-mcp = "bb_weaver.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
