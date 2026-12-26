@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:13,083
+Irys Stateful Swarms beats frontier models on Harvey LAB. I audited all 6 published blackboards—6,428 entries—and built Blackboard Weaver to fix the missing graph layer.
+
+2
+00:00:13,176 --> 00:00:30,126
+The audit found zero contradiction edges out of 6,428 entries, 1,478 silent ID collisions, and 94.2 percent flat confidence above 0.90—caused by a 100-retry cap in blackboard.py.
+
+3
+00:00:30,219 --> 00:00:46,924
+With zero API keys, one CLI command repairs all 1,203 Credit Agreement collisions, lifts Health Score from 9.9 to 89.8, and catches the 150k versus 50k agency fee conflict in 1.25 seconds.
+
+4
+00:00:47,017 --> 00:01:02,633
+Across all 6 snapshots in 3.41 seconds, the Studio tracks zero remaining collisions, 82 new contradiction edges, 1,342 support edges, and Health Score rising from 37.9 to 96.6.
+
+5
+00:01:02,726 --> 00:01:15,987
+On Sanctions, both Zenith Petrochemical and Zenith Petrochem shared license JAFZA-2019-08771. Weaver flags the drift—and keeps lookalike Zenith Petroleum FZE separate.
+
+6
+00:01:16,080 --> 00:01:29,674
+On UCC Liens, Pinnacle Industrial Solutions Inc. and its suffix-dropped variant share EIN 34-2187650. False-positive debtor Pinnacle Services stays cleanly guarded.
+
+7
+00:01:29,767 --> 00:01:40,317
+The Woven Graph Explorer visualizes live corroboration links, entity drift edges, and cross-document value conflicts—like 9-month versus 12-month divestiture windows.
+
+8
+00:01:40,409 --> 00:01:52,137
+Evidence-based calibration fixes the flat confidence wall, dropping entries above 0.90 from 94.2 percent down to 8.0 percent so disputed claims surface.
+
+9
+00:01:52,230 --> 00:02:05,069
+Auditing all 15 real failed criteria: 12 were inside the blackboard, 8 are rescued directly, 1 UCC 9-506(c) check is rule-injected, and 2 are genuine extraction gaps.
+
+10
+00:02:05,161 --> 00:02:17,689
+Run Blackboard Weaver as a zero-dep CLI, a 5-tool MCP server beside blackboard-mcp, or online at GitHub Pages—with F1 1.000 and zero false positives.
